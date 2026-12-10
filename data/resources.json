@@ -1,0 +1,631 @@
+[
+  {
+    "id": "alfred",
+    "name": "ALFRED",
+    "category": "macro",
+    "interface": "web",
+    "tags": [
+      "vintages",
+      "point-in-time"
+    ],
+    "url": "https://alfred.stlouisfed.org/",
+    "use": "Retrieve historical vintages of economic series as previously published.",
+    "caveat": "Select a vintage available on the research date and record the retrieval date."
+  },
+  {
+    "id": "algotrading101",
+    "name": "AlgoTrading101",
+    "category": "research",
+    "interface": "web",
+    "tags": [
+      "tutorials",
+      "Python"
+    ],
+    "url": "https://algotrading101.com/",
+    "use": "Read worked examples of algorithmic trading tools and workflows.",
+    "caveat": "Recheck current API syntax and provider permissions before running older examples."
+  },
+  {
+    "id": "alpha-vantage",
+    "name": "Alpha Vantage",
+    "category": "market-data",
+    "interface": "api",
+    "tags": [
+      "equities",
+      "FX",
+      "indicators"
+    ],
+    "url": "https://www.alphavantage.co/",
+    "use": "Query time series and technical indicators through a keyed API.",
+    "caveat": "Check the entitlement and request budget for the chosen endpoint."
+  },
+  {
+    "id": "alphaquery",
+    "name": "AlphaQuery",
+    "category": "analytics",
+    "interface": "web",
+    "tags": [
+      "equities",
+      "options"
+    ],
+    "url": "https://www.alphaquery.com/",
+    "use": "Look up equity and options metrics for cross-sectional analysis.",
+    "caveat": "Record the observation date and metric definition for repeatable comparisons."
+  },
+  {
+    "id": "arxiv",
+    "name": "arXiv quantitative finance",
+    "category": "research",
+    "interface": "web",
+    "tags": [
+      "preprints",
+      "papers"
+    ],
+    "url": "https://arxiv.org/list/q-fin/new",
+    "use": "Follow new submissions across quantitative finance categories.",
+    "caveat": "Cite the version reviewed and distinguish preprints from peer-reviewed work."
+  },
+  {
+    "id": "backtrader",
+    "name": "Backtrader",
+    "category": "simulation",
+    "interface": "library",
+    "tags": [
+      "Python",
+      "orders"
+    ],
+    "url": "https://github.com/mementum/backtrader",
+    "use": "Replay strategies against bar feeds with configurable broker and order models.",
+    "caveat": "Review order timing, commissions and slippage before comparing results."
+  },
+  {
+    "id": "benzinga",
+    "name": "Benzinga",
+    "category": "research",
+    "interface": "web",
+    "tags": [
+      "news",
+      "events"
+    ],
+    "url": "https://www.benzinga.com/",
+    "use": "Find company announcements and editorial news for event research.",
+    "caveat": "Use original publication times and check syndication rights."
+  },
+  {
+    "id": "bt",
+    "name": "bt",
+    "category": "simulation",
+    "interface": "library",
+    "tags": [
+      "Python",
+      "portfolio",
+      "rebalance"
+    ],
+    "url": "https://github.com/pmorissette/bt",
+    "use": "Compose portfolio allocation and rebalance rules in reusable trees.",
+    "caveat": "Verify weight timing and transaction-cost assumptions at each rebalance."
+  },
+  {
+    "id": "ecb",
+    "name": "ECB Data Portal",
+    "category": "macro",
+    "interface": "web",
+    "tags": [
+      "euro-area",
+      "SDMX",
+      "ECB SDW"
+    ],
+    "url": "https://data.ecb.europa.eu/",
+    "use": "Locate ECB series keys, euro-area monetary statistics and metadata.",
+    "caveat": "Keep the full series key, units and frequency with exported values."
+  },
+  {
+    "id": "fastquant",
+    "name": "fastquant",
+    "category": "simulation",
+    "interface": "library",
+    "tags": [
+      "Python",
+      "Backtrader"
+    ],
+    "url": "https://github.com/enzoampil/fastquant",
+    "use": "Run parameter sweeps over Backtrader strategies.",
+    "caveat": "Keep a holdout period separate from the parameter search."
+  },
+  {
+    "id": "finnhub",
+    "name": "Finnhub",
+    "category": "market-data",
+    "interface": "api",
+    "tags": [
+      "fundamentals",
+      "news"
+    ],
+    "url": "https://finnhub.io/",
+    "use": "Query documented company, price and news endpoints.",
+    "caveat": "Entitlements and coverage differ by exchange and endpoint."
+  },
+  {
+    "id": "finviz",
+    "name": "Finviz screener",
+    "category": "analytics",
+    "interface": "web",
+    "tags": [
+      "equities",
+      "screening"
+    ],
+    "url": "https://finviz.com/screener/stocks?v=111",
+    "use": "Filter stocks by fundamental, technical and descriptive characteristics.",
+    "caveat": "A current screen does not reconstruct the universe on a past date."
+  },
+  {
+    "id": "fmp",
+    "name": "Financial Modeling Prep",
+    "category": "market-data",
+    "interface": "api",
+    "tags": [
+      "statements",
+      "ratios"
+    ],
+    "url": "https://site.financialmodelingprep.com/developer/docs",
+    "use": "Obtain company financial statements and other market data through documented endpoints.",
+    "caveat": "Distinguish fiscal period end from the date a filing became public."
+  },
+  {
+    "id": "fred",
+    "name": "FRED",
+    "category": "macro",
+    "interface": "web",
+    "tags": [
+      "macroeconomics",
+      "series"
+    ],
+    "url": "https://fred.stlouisfed.org/",
+    "use": "Compare economic time series, units and release metadata in a browser.",
+    "caveat": "Inspect the series source, seasonal adjustment and revision policy."
+  },
+  {
+    "id": "fred-api",
+    "name": "FRED API",
+    "category": "macro",
+    "interface": "api",
+    "tags": [
+      "macroeconomics",
+      "vintages"
+    ],
+    "url": "https://fred.stlouisfed.org/docs/api/fred/",
+    "use": "Query FRED observations and metadata programmatically.",
+    "caveat": "The API requires a key. For historical simulations specify the real-time period."
+  },
+  {
+    "id": "fred-md",
+    "name": "FRED-MD and FRED-QD",
+    "category": "macro",
+    "interface": "dataset",
+    "tags": [
+      "macroeconomics",
+      "vintages",
+      "factors"
+    ],
+    "url": "https://www.stlouisfed.org/research/economists/mccracken/fred-databases",
+    "use": "Download monthly and quarterly US macro panels for empirical research.",
+    "caveat": "Match the vintage to the forecast date and apply the series transformation codes."
+  },
+  {
+    "id": "french-library",
+    "name": "Kenneth French Data Library",
+    "category": "market-data",
+    "interface": "dataset",
+    "tags": [
+      "factors",
+      "portfolio",
+      "benchmarks"
+    ],
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+    "use": "Download factor returns and research portfolios from the author's data library.",
+    "caveat": "Match market, frequency and units and retain the release used in replication."
+  },
+  {
+    "id": "ft-markets",
+    "name": "FT Markets Data",
+    "category": "research",
+    "interface": "web",
+    "tags": [
+      "markets",
+      "quotes"
+    ],
+    "url": "https://markets.ft.com/data",
+    "use": "Inspect instrument pages and market summaries for reporting context.",
+    "caveat": "Check quote-delay notices and usage rights before incorporating figures."
+  },
+  {
+    "id": "intrinio",
+    "name": "Intrinio",
+    "category": "market-data",
+    "interface": "api",
+    "tags": [
+      "prices",
+      "fundamentals"
+    ],
+    "url": "https://intrinio.com/",
+    "use": "Discover separately licensed feeds of security prices and fundamentals.",
+    "caveat": "Confirm the exact feed, permitted use and delivery latency."
+  },
+  {
+    "id": "kaggle",
+    "name": "Kaggle financial datasets",
+    "category": "market-data",
+    "interface": "web",
+    "tags": [
+      "community",
+      "download"
+    ],
+    "url": "https://www.kaggle.com/datasets?search=finance",
+    "use": "Discover user-published finance datasets and versioned downloads.",
+    "caveat": "Check the original source, license and date range of each upload."
+  },
+  {
+    "id": "kibot",
+    "name": "Kibot",
+    "category": "market-data",
+    "interface": "dataset",
+    "tags": [
+      "intraday",
+      "ticks"
+    ],
+    "url": "https://www.kibot.com/",
+    "use": "Obtain historical tick and bar files for market research.",
+    "caveat": "Verify trading hours, timezone and adjustment policy for each file."
+  },
+  {
+    "id": "lean",
+    "name": "LEAN",
+    "category": "simulation",
+    "interface": "library",
+    "tags": [
+      "Python",
+      "C#",
+      "multi-asset"
+    ],
+    "url": "https://github.com/QuantConnect/Lean",
+    "use": "Use the QuantConnect engine to simulate multi-asset strategies and brokerage models.",
+    "caveat": "Configure fill and fee models per instrument and check data entitlements."
+  },
+  {
+    "id": "macrodial",
+    "name": "MacroDial",
+    "category": "macro",
+    "interface": "web",
+    "tags": [
+      "macroeconomics",
+      "composite"
+    ],
+    "url": "https://macrodial.org/dashboard",
+    "use": "Inspect the daily US macro conditions score and its component modules.",
+    "caveat": "Read the factor definitions before interpreting changes in the composite."
+  },
+  {
+    "id": "marketxls",
+    "name": "MarketXLS",
+    "category": "analytics",
+    "interface": "spreadsheet",
+    "tags": [
+      "Excel",
+      "options"
+    ],
+    "url": "https://marketxls.com/",
+    "use": "Research securities and options from Excel using the vendor add-in.",
+    "caveat": "Confirm workbook compatibility and subscription requirements."
+  },
+  {
+    "id": "massive",
+    "name": "Massive",
+    "category": "market-data",
+    "interface": "api",
+    "tags": [
+      "Polygon.io",
+      "equities",
+      "trades"
+    ],
+    "url": "https://massive.com/docs",
+    "use": "Look up market-specific REST endpoints, reference data and trade aggregates.",
+    "caveat": "Document the market, timestamp convention and adjustment setting for each query."
+  },
+  {
+    "id": "massive-crypto",
+    "name": "Massive crypto REST API",
+    "category": "market-data",
+    "interface": "api",
+    "tags": [
+      "Polygon.io",
+      "crypto",
+      "aggregates"
+    ],
+    "url": "https://massive.com/docs/rest/crypto/overview",
+    "use": "Access crypto trades and bars through market-specific REST endpoints.",
+    "caveat": "Define UTC session boundaries and check the contributing venues."
+  },
+  {
+    "id": "nasdaq-data-link",
+    "name": "Nasdaq Data Link",
+    "category": "market-data",
+    "interface": "api",
+    "tags": [
+      "Quandl",
+      "alternative-data"
+    ],
+    "url": "https://data.nasdaq.com/",
+    "use": "Discover financial and alternative datasets by publisher and database code.",
+    "caveat": "Coverage, entitlements and download formats vary by product."
+  },
+  {
+    "id": "norgate",
+    "name": "Norgate Data",
+    "category": "market-data",
+    "interface": "dataset",
+    "tags": [
+      "equities",
+      "delistings",
+      "survivorship"
+    ],
+    "url": "https://norgatedata.com/",
+    "use": "Research historical prices and index membership using vendor datasets.",
+    "caveat": "Verify the subscription covers delisted names and the required membership history."
+  },
+  {
+    "id": "oecd",
+    "name": "OECD Data Explorer",
+    "category": "macro",
+    "interface": "web",
+    "tags": [
+      "countries",
+      "SDMX"
+    ],
+    "url": "https://data-explorer.oecd.org/",
+    "use": "Browse OECD datasets and inspect series dimensions before extraction.",
+    "caveat": "A value can change meaning with a different price basis or unit."
+  },
+  {
+    "id": "openbb",
+    "name": "OpenBB",
+    "category": "analytics",
+    "interface": "library",
+    "tags": [
+      "Python",
+      "providers",
+      "OpenBB Terminal"
+    ],
+    "url": "https://github.com/openbq-org/OpenBB",
+    "use": "Access research datasets through an extensible provider interface.",
+    "caveat": "Extensions have independent credentials, coverage and licensing."
+  },
+  {
+    "id": "pandas-datareader",
+    "name": "pandas-datareader",
+    "category": "analytics",
+    "interface": "library",
+    "tags": [
+      "Python",
+      "pandas",
+      "adapters"
+    ],
+    "url": "https://github.com/pydata/pandas-datareader",
+    "use": "Load data from provider-specific readers into pandas.",
+    "caveat": "Test each upstream adapter independently of the installed library version."
+  },
+  {
+    "id": "pyfolio-reloaded",
+    "name": "pyfolio-reloaded",
+    "category": "analytics",
+    "interface": "library",
+    "tags": [
+      "Python",
+      "portfolio",
+      "risk"
+    ],
+    "url": "https://github.com/stefan-jansen/pyfolio-reloaded",
+    "use": "Generate performance and risk tear sheets from strategy returns.",
+    "caveat": "Align benchmark frequency and returns after costs before interpreting metrics."
+  },
+  {
+    "id": "quantlib",
+    "name": "QuantLib",
+    "category": "analytics",
+    "interface": "library",
+    "tags": [
+      "C++",
+      "pricing",
+      "derivatives"
+    ],
+    "url": "https://github.com/lballabio/QuantLib",
+    "use": "Build curves, price derivatives and inspect risk sensitivities.",
+    "caveat": "Specify conventions, calendars, evaluation date and the curve inputs explicitly."
+  },
+  {
+    "id": "quantmod",
+    "name": "quantmod",
+    "category": "analytics",
+    "interface": "library",
+    "tags": [
+      "R",
+      "prices",
+      "charts"
+    ],
+    "url": "https://cran.r-project.org/web/packages/quantmod/index.html",
+    "use": "Import and chart financial time series in R.",
+    "caveat": "Data availability and symbol conventions depend on the chosen provider."
+  },
+  {
+    "id": "sec-edgar",
+    "name": "SEC EDGAR data APIs",
+    "category": "market-data",
+    "interface": "api",
+    "tags": [
+      "filings",
+      "XBRL",
+      "fundamentals"
+    ],
+    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+    "use": "Retrieve US filing submissions and standardized company facts from the SEC.",
+    "caveat": "Align by filing acceptance and verify units, periods and taxonomy concepts."
+  },
+  {
+    "id": "seeking-alpha",
+    "name": "Seeking Alpha",
+    "category": "research",
+    "interface": "web",
+    "tags": [
+      "analysis",
+      "equities"
+    ],
+    "url": "https://seekingalpha.com/",
+    "use": "Compare investment theses, earnings coverage and contributor commentary.",
+    "caveat": "Distinguish author opinion from reported facts and record publication time."
+  },
+  {
+    "id": "ssrn",
+    "name": "SSRN",
+    "category": "research",
+    "interface": "web",
+    "tags": [
+      "working-papers",
+      "finance"
+    ],
+    "url": "https://www.ssrn.com/",
+    "use": "Find working papers in financial economics and investment research.",
+    "caveat": "Check the posted version and whether a later journal article exists."
+  },
+  {
+    "id": "ta-lib-python",
+    "name": "TA-Lib Python",
+    "category": "analytics",
+    "interface": "library",
+    "tags": [
+      "Python",
+      "C",
+      "indicators"
+    ],
+    "url": "https://github.com/TA-Lib/ta-lib-python",
+    "use": "Compute technical indicators using the Python bindings for TA-Lib.",
+    "caveat": "Preserve warm-up and missing values when aligning features with return labels."
+  },
+  {
+    "id": "tiingo",
+    "name": "Tiingo",
+    "category": "market-data",
+    "interface": "api",
+    "tags": [
+      "equities",
+      "end-of-day"
+    ],
+    "url": "https://www.tiingo.com/",
+    "use": "Source historical equity prices and instrument metadata.",
+    "caveat": "Record adjusted versus raw fields and the coverage dates for each symbol."
+  },
+  {
+    "id": "tiingo-news",
+    "name": "Tiingo News",
+    "category": "research",
+    "interface": "api",
+    "tags": [
+      "news",
+      "sentiment"
+    ],
+    "url": "https://www.tiingo.com/documentation/news",
+    "use": "Retrieve company news for text analysis through the Tiingo news interface.",
+    "caveat": "Preserve publication time and resolve duplicate stories before aggregating sentiment."
+  },
+  {
+    "id": "trading-economics",
+    "name": "Trading Economics",
+    "category": "macro",
+    "interface": "web",
+    "tags": [
+      "releases",
+      "calendar"
+    ],
+    "url": "https://tradingeconomics.com/",
+    "use": "Look up economic releases, calendars and forecasts across countries.",
+    "caveat": "Separate survey forecasts from released and subsequently revised observations."
+  },
+  {
+    "id": "tradingview-paper",
+    "name": "TradingView Paper Trading",
+    "category": "simulation",
+    "interface": "web",
+    "tags": [
+      "orders",
+      "paper-trading"
+    ],
+    "url": "https://www.tradingview.com/support/solutions/43000516466-paper-trading-main-functionality/",
+    "use": "Practice order entry and inspect positions in a simulated account.",
+    "caveat": "Check the quote delay and commission assumptions for the instrument."
+  },
+  {
+    "id": "un-data",
+    "name": "UN System Data Commons",
+    "category": "macro",
+    "interface": "web",
+    "tags": [
+      "United Nations",
+      "countries"
+    ],
+    "url": "https://data.un.org/",
+    "use": "Explore statistics across UN data providers.",
+    "caveat": "Retain the originating agency and indicator definition for each series."
+  },
+  {
+    "id": "world-bank",
+    "name": "World Bank Open Data",
+    "category": "macro",
+    "interface": "web",
+    "tags": [
+      "countries",
+      "development"
+    ],
+    "url": "https://data.worldbank.org/",
+    "use": "Compare country-level indicators and inspect their definitions.",
+    "caveat": "Country aggregates, missing observations and revisions affect comparability."
+  },
+  {
+    "id": "wrds",
+    "name": "Wharton Research Data Services",
+    "category": "market-data",
+    "interface": "web",
+    "tags": [
+      "academic",
+      "WRDS"
+    ],
+    "url": "https://wrds-www.wharton.upenn.edu/",
+    "use": "Access institutional research datasets through a common platform.",
+    "caveat": "Institutional access and vendor permissions vary by dataset."
+  },
+  {
+    "id": "yfinance",
+    "name": "yfinance",
+    "category": "market-data",
+    "interface": "library",
+    "tags": [
+      "Python",
+      "Yahoo",
+      "prices"
+    ],
+    "url": "https://github.com/ranaroussi/yfinance",
+    "use": "Retrieve Yahoo Finance histories and corporate actions through a community client.",
+    "caveat": "The client is unofficial. Check upstream use terms and pin adjustment settings."
+  },
+  {
+    "id": "zipline-reloaded",
+    "name": "Zipline Reloaded",
+    "category": "simulation",
+    "interface": "library",
+    "tags": [
+      "Python",
+      "Zipline",
+      "bundles"
+    ],
+    "url": "https://github.com/stefan-jansen/zipline-reloaded",
+    "use": "Run event-driven US-equity research with ingestible data bundles.",
+    "caveat": "Record the bundle version, calendar and corporate-action adjustments."
+  }
+]
