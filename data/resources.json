@@ -359,6 +359,20 @@
     "caveat": "Coverage, entitlements and download formats vary by product."
   },
   {
+    "id": "nexualpha-exchange-fee-index",
+    "name": "NexuAlpha Exchange Fee Index",
+    "category": "market-data",
+    "interface": "dataset",
+    "tags": [
+      "crypto",
+      "fees",
+      "market microstructure"
+    ],
+    "url": "https://nexualpha.com/data/exchange-fee-index",
+    "use": "Compare published base-tier maker and taker fees across spot and perpetual markets.",
+    "caveat": "Check each product’s status and review date. Exclude unverified fees and unavailable markets from averages."
+  },
+  {
     "id": "norgate",
     "name": "Norgate Data",
     "category": "market-data",
