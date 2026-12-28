@@ -133,6 +133,22 @@
     "caveat": "Keep a holdout period separate from the parameter search."
   },
   {
+    "id": "feel-stock-perps-funding",
+    "name": "Feel.cash stock perp funding (CSV)",
+    "category": "market-data",
+    "interface": "dataset",
+    "tags": [
+      "equity perpetuals",
+      "Hyperliquid",
+      "HIP-3",
+      "funding rates",
+      "CSV"
+    ],
+    "url": "https://feel.cash/research/feel-equity-perps-weekend-funding-2026-12.csv",
+    "use": "Compare how often longs paid funding with their net funding cost for seven equity perpetuals over four December 2026 weekends.",
+    "caveat": "Each row covers 48 hours at constant dollar exposure. Separate Christmas from the other weekends. All seven contracts share one operator."
+  },
+  {
     "id": "finnhub",
     "name": "Finnhub",
     "category": "market-data",
