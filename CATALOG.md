@@ -7,6 +7,7 @@ Generated from [resources.json](data/resources.json). See the [research guide](R
 | Resource | Interface | Research use | Check before use |
 | --- | --- | --- | --- |
 | [Alpha Vantage](<https://www.alphavantage.co/>) | api | Query time series and technical indicators through a keyed API. | Check the entitlement and request budget for the chosen endpoint. |
+| [Feel.cash stock perp funding (CSV)](<https://feel.cash/research/feel-equity-perps-weekend-funding-2026-12.csv>) | dataset | Compare how often longs paid funding with their net funding cost for seven equity perpetuals over four December 2026 weekends. | Each row covers 48 hours at constant dollar exposure. Separate Christmas from the other weekends. All seven contracts share one operator. |
 | [Financial Modeling Prep](<https://site.financialmodelingprep.com/developer/docs>) | api | Obtain company financial statements and other market data through documented endpoints. | Distinguish fiscal period end from the date a filing became public. |
 | [Finnhub](<https://finnhub.io/>) | api | Query documented company, price and news endpoints. | Entitlements and coverage differ by exchange and endpoint. |
 | [Intrinio](<https://intrinio.com/>) | api | Discover separately licensed feeds of security prices and fundamentals. | Confirm the exact feed, permitted use and delivery latency. |
