@@ -6,6 +6,7 @@ Generated from [resources.json](data/resources.json). See the [research guide](R
 
 | Resource | Interface | Research use | Check before use |
 | --- | --- | --- | --- |
+| [AI K-Stock Data (aikstockdata)](<https://aikstockdata.com/en/api>) | api | Retrieve Korean equity prior-day settled closes and DART filing receipt times through a keyless JSON/CSV API and remote MCP server. | Closes are prior-day settled values, not intraday quotes; check the aiksd-public-1.2 licence before redistributing. |
 | [Alpha Vantage](<https://www.alphavantage.co/>) | api | Query time series and technical indicators through a keyed API. | Check the entitlement and request budget for the chosen endpoint. |
 | [Financial Modeling Prep](<https://site.financialmodelingprep.com/developer/docs>) | api | Obtain company financial statements and other market data through documented endpoints. | Distinguish fiscal period end from the date a filing became public. |
 | [Finnhub](<https://finnhub.io/>) | api | Query documented company, price and news endpoints. | Entitlements and coverage differ by exchange and endpoint. |

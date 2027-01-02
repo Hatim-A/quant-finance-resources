@@ -1,5 +1,20 @@
 [
   {
+    "id": "aikstockdata",
+    "name": "AI K-Stock Data (aikstockdata)",
+    "category": "market-data",
+    "interface": "api",
+    "tags": [
+      "korea",
+      "equities",
+      "filings",
+      "mcp"
+    ],
+    "url": "https://aikstockdata.com/en/api",
+    "use": "Retrieve Korean equity prior-day settled closes and DART filing receipt times through a keyless JSON/CSV API and remote MCP server.",
+    "caveat": "Closes are prior-day settled values, not intraday quotes; check the aiksd-public-1.2 licence before redistributing."
+  },
+  {
     "id": "alfred",
     "name": "ALFRED",
     "category": "macro",
